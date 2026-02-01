@@ -1,0 +1,54 @@
+﻿@{
+    ViewData["Title"] = "Cooking & Food";
+}
+
+<div class="container py-4">
+    <header class="mb-4">
+        <h1 class="display-5">Cooking, food, and why I enjoy it</h1>
+        <p class="lead">
+            Cooking is one of my favorite hobbies because it blends creativity, problem-solving,
+            and something everyone enjoys: eating.
+        </p>
+    </header>
+
+    <section class="row g-4">
+        <div class="col-md-6">
+            <div class="img-box">
+                <img src="~/foodpic2.jpg"
+                     alt="Cooking food in a kitchen" />
+            </div>
+        </div>
+
+        <div class="col-md-6">
+            <div class="img-box">
+                <img src="~/foodpic1.jpeg"
+                     alt="Plated meal ready to eat" />
+            </div>
+        </div>
+    </section>
+
+
+    <section class="mt-4">
+        <p>
+            I enjoy cooking because it lets me slow down and focus on a process. From prepping
+            ingredients to timing everything correctly, cooking feels both relaxing and rewarding.
+            There is always something new to try, whether it’s a different technique or a new cuisine.
+        </p>
+
+        <p>
+            Food is also a way to connect with other people. Cooking for friends or family makes meals
+            more meaningful, and sharing food often becomes the center of good conversations and memories.
+        </p>
+
+        <p>
+            Eating is the payoff. Trying new flavors, improving a recipe over time, and learning what
+            works (and what doesn’t) makes cooking feel like a skill that constantly improves with practice.
+        </p>
+
+        <a class="btn btn-primary mt-2" 
+           asp-controller="Hobby"
+           asp-action="Tips">
+            Go to Cooking Tips
+        </a>
+    </section>
+</div>

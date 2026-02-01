@@ -1,0 +1,60 @@
+﻿@{
+    ViewData["Title"] = "Cooking Tutoring Calculator";
+}
+
+<div class="container py-4">
+    <header class="mb-4">
+        <h1 class="display-6">Cooking Tutoring Cost Calculator</h1>
+        <p class="lead">
+            Estimate what I would charge to tutor you on cooking basics, meal planning, and technique.
+        </p>
+    </header>
+
+    <section class="row g-3" style="max-width: 720px;">
+        <div class="col-12">
+            <label for="hoursInput" class="form-label">Hours needed</label>
+            <input id="hoursInput"
+                   class="form-control"
+                   type="number"
+                   inputmode="decimal"
+                   min="0"
+                   step="0.5"
+                   placeholder="e.g., 2" />
+            <div id="hoursError" class="text-danger mt-1" style="display:none;"></div>
+        </div>
+
+        <div class="col-12">
+            <label for="rateInput" class="form-label">Hourly rate (USD)</label>
+            <input id="rateInput"
+                   class="form-control"
+                   type="text"
+                   value="35.00"
+                   readonly />
+            <div class="form-text">This is fixed for the estimate.</div>
+        </div>
+
+        <div class="col-12 d-flex gap-2">
+            <button id="calcBtn" type="button" class="btn btn-primary">
+                Calculate Total
+            </button>
+
+            <a class="btn btn-outline-secondary" asp-controller="Home" asp-action="Index">
+                Back to Home
+            </a>
+        </div>
+
+        <div class="col-12">
+            <label for="totalOutput" class="form-label">Total (USD)</label>
+            <input id="totalOutput"
+                   class="form-control"
+                   type="text"
+                   readonly
+                   placeholder="0.00" />
+        </div>
+    </section>
+</div>
+
+@section Scripts { 
+    
+    <script src="~/js/tutorCalculator.js"></script>
+}
